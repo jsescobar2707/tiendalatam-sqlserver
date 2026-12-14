@@ -1,0 +1,2 @@
+# Los CSV deben conservar sus saltos de línea CRLF: la carga usa ROWTERMINATOR = 0x0d0a
+*.csv -text
